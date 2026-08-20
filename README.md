@@ -1,5 +1,8 @@
 # Subject2Object
 
+[![DOI](https://zenodo.org/badge/1341009749.svg)](https://doi.org/10.5281/zenodo.22033640)
+[![tests](https://github.com/drquandary/subject2object/actions/workflows/tests.yml/badge.svg)](https://github.com/drquandary/subject2object/actions/workflows/tests.yml)
+
 **Computational-phenomenological extraction of experiential networks from first-person reports.**
 
 Three language-model agents read short written reports of an experience — one agent
