@@ -42,9 +42,12 @@
     "neuroaesthetics"
   ],
   "language": "eng",
-  "grants": [
-    { "id": "2021-10446" },
-    { "id": "2024-33305" }
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/drquandary/subject2object",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ],
   "notes": "Supported by Templeton Religion Trust (grants 2021-10446 and 2024-33305), the Scolari Fund, and the Dolores Smith Innovation Fund, through the Penn Center for Neuroaesthetics. Code is released under the MIT licence; the accompanying dataset is released separately under CC BY 4.0."
 }
