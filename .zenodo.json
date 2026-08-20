@@ -1,0 +1,50 @@
+{
+  "title": "subject2object: computational-phenomenological extraction of experiential networks from first-person reports",
+  "description": "<p>Pipeline accompanying Vadala et al., <em>A computational framework to quantify phenomenology: extracting the nature of first-person aesthetic experiences</em>. Six stages: language-model extraction of node-edge-node triples from first-person reports, bootstrap resampling across independent runs, consistency filtering, relation-label normalisation, matched-foil generation for human validation, and directed-network assembly and analysis.</p><p>Installable package with a <code>s2o</code> command-line interface, a test suite including an offline reproduction check against the published network metrics, and a synthetic demonstration that runs without an API key.</p>",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Vadala, Jeffrey R.",
+      "orcid": "0000-0003-3656-8290",
+      "affiliation": "Penn Center for Neuroaesthetics, Perelman School of Medicine, University of Pennsylvania"
+    },
+    {
+      "name": "Christensen, Alexander P.",
+      "orcid": "0000-0002-9798-7037",
+      "affiliation": "Department of Psychology and Human Development, Vanderbilt University"
+    },
+    {
+      "name": "Darda, Kohinoor M.",
+      "orcid": "0000-0002-2692-7360",
+      "affiliation": "Advancement and Research in the Sciences and Arts (ARISA) Foundation"
+    },
+    {
+      "name": "Bobrow, Isabella",
+      "orcid": "0009-0008-6787-5123",
+      "affiliation": "Penn Center for Neuroaesthetics, Perelman School of Medicine, University of Pennsylvania"
+    },
+    {
+      "name": "Chatterjee, Anjan",
+      "orcid": "0000-0002-9092-8560",
+      "affiliation": "Penn Center for Neuroaesthetics, Perelman School of Medicine, University of Pennsylvania"
+    }
+  ],
+  "keywords": [
+    "computational phenomenology",
+    "aesthetic experience",
+    "semantic networks",
+    "qualitative analysis",
+    "large language models",
+    "first-person reports",
+    "reproducible research",
+    "neuroaesthetics"
+  ],
+  "language": "eng",
+  "grants": [
+    { "id": "2021-10446" },
+    { "id": "2024-33305" }
+  ],
+  "notes": "Supported by Templeton Religion Trust (grants 2021-10446 and 2024-33305), the Scolari Fund, and the Dolores Smith Innovation Fund, through the Penn Center for Neuroaesthetics. Code is released under the MIT licence; the accompanying dataset is released separately under CC BY 4.0."
+}

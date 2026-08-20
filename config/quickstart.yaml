@@ -1,0 +1,15 @@
+# Minimal configuration for trying the pipeline on your own reports.
+# Reduced bootstrap runs keeps the first run cheap; use 10 for real work.
+
+run_id: quickstart
+input_csv: data/my_responses.csv
+output_dir: output_quickstart
+
+extraction:
+  bootstrap_runs: 3
+  max_concurrent: 3
+
+consistency:
+  # With 3 runs the composite is coarser; 0.50 still means "recurs in
+  # at least half the runs", but the published threshold assumes 10.
+  threshold: 0.50

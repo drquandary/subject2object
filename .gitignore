@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# pipeline outputs and data
+output*/
+_t/
+*.db
+*.db-wal
+*.db-shm
+data/*.csv
+!data/README.md
+
+# large embeddings (not redistributed)
+glove*.txt
+*.magnitude
+
+.DS_Store
+.idea/
+.vscode/

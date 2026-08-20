@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "subject2object: computational-phenomenological extraction of experiential networks from first-person reports"
+version: 1.0.0
+license: MIT
+type: software
+repository-code: "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/subject2object"
+authors:
+  - family-names: Vadala
+    given-names: Jeffrey R.
+    orcid: "https://orcid.org/0000-0003-3656-8290"
+    affiliation: "Penn Center for Neuroaesthetics, Perelman School of Medicine, University of Pennsylvania"
+  - family-names: Christensen
+    given-names: Alexander P.
+    orcid: "https://orcid.org/0000-0002-9798-7037"
+    affiliation: "Department of Psychology and Human Development, Vanderbilt University"
+  - family-names: Darda
+    given-names: Kohinoor M.
+    orcid: "https://orcid.org/0000-0002-2692-7360"
+    affiliation: "Advancement and Research in the Sciences and Arts (ARISA) Foundation"
+  - family-names: Bobrow
+    given-names: Isabella
+    orcid: "https://orcid.org/0009-0008-6787-5123"
+    affiliation: "Penn Center for Neuroaesthetics, Perelman School of Medicine, University of Pennsylvania"
+  - family-names: Chatterjee
+    given-names: Anjan
+    orcid: "https://orcid.org/0000-0002-9092-8560"
+    affiliation: "Penn Center for Neuroaesthetics, Perelman School of Medicine, University of Pennsylvania"
+keywords:
+  - computational phenomenology
+  - aesthetic experience
+  - semantic networks
+  - large language models
+  - first-person reports
+preferred-citation:
+  type: article
+  title: "A computational framework to quantify phenomenology: extracting the nature of first-person aesthetic experiences"
+  status: submitted
+  authors:
+    - family-names: Vadala
+      given-names: Jeffrey R.
+      orcid: "https://orcid.org/0000-0003-3656-8290"
+    - family-names: Christensen
+      given-names: Alexander P.
+      orcid: "https://orcid.org/0000-0002-9798-7037"
+    - family-names: Darda
+      given-names: Kohinoor M.
+      orcid: "https://orcid.org/0000-0002-2692-7360"
+    - family-names: Bobrow
+      given-names: Isabella
+      orcid: "https://orcid.org/0009-0008-6787-5123"
+    - family-names: Chatterjee
+      given-names: Anjan
+      orcid: "https://orcid.org/0000-0002-9092-8560"

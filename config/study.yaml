@@ -1,0 +1,39 @@
+# Configuration reproducing the published study.
+# Every value here is the value used in the paper. The resolved config is
+# hashed into output/manifest.json, so any change is visible in provenance.
+
+run_id: published_study
+input_csv: data/responses.csv
+text_column: response_text
+id_column: response_id
+output_dir: output
+
+extraction:
+  model: claude-sonnet-4-20250514
+  max_tokens: 4096
+  # The published run did not pass a temperature and the proxy in use was not
+  # instrumented, so the effective value was not recoverable. 1.0 is the
+  # Anthropic Messages API default and is what the paper reports as inferred.
+  # Sampling MUST be stochastic: the consistency filter depends on it.
+  temperature: 1.0
+  bootstrap_runs: 10        # each report is read 10 times per domain
+  max_concurrent: 5
+  max_retries: 3
+  provider: anthropic
+
+consistency:
+  threshold: 0.50           # retain relations recurring in >= half of runs
+
+normalization:
+  lemmatize_nodes: true
+  strict: true              # fail if any relation label is unmapped
+
+foils:
+  target_similarity: 0.30
+  similarity_tolerance: 0.10
+  embeddings_path: null     # set to glove.6B.300d.txt to enable stage 5
+  seed: 42
+
+networks:
+  bootstrap_resamples: 2000
+  seed: 42
