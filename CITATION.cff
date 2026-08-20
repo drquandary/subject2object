@@ -4,7 +4,7 @@ title: "subject2object: computational-phenomenological extraction of experientia
 version: 1.0.0
 license: MIT
 type: software
-repository-code: "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/subject2object"
+repository-code: "https://github.com/drquandary/subject2object"
 authors:
   - family-names: Vadala
     given-names: Jeffrey R.
