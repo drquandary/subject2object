@@ -147,9 +147,8 @@ report and domain, on four components:
 - **edge Jaccard** — frequency of that exact triple
 - **label agreement** — among relations over the same node pair, the share sharing its label
 
-The composite is their unweighted mean. A relation is retained at **>= 0.50**: it
-recurred in at least half of the independent runs. The threshold is a transparent
-midpoint, not a tuned value; the full score distribution is written to
+The composite is their unweighted mean. A relation is retained at **>= 0.50**.
+This is a cutoff on the composite score, not a count of runs. The full score distribution is written to
 `all_relationship_consistency_scores.csv` so any other cutoff can be examined.
 
 ## Prompts are the instrument

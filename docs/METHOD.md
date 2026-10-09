@@ -39,7 +39,7 @@ inspectable instrument.
 | consistency | S6 | `recompute_consistency_v2.py` |
 | normalize | S7 | `normalize_edge_labels.py`, `lemmatize_node_labels.py` |
 | foils | S8 | `final_foil_generator.py` and variants |
-| validate | S9 | `analyze_consistency.py` |
+| validate | S9 | `paper/validation_statistics.py` reproduces main Table 4 |
 | networks | S10 | `01_network_analysis.py` |
 
 ## Two consistency scripts existed
@@ -114,7 +114,28 @@ forwarded unmodified.
 
 This framework requires the value explicitly and records it in the manifest. Evidence
 that sampling was genuinely stochastic in the original run: 236 of 320 retained triples
-(73.8%) did not recur in all ten runs.
+(73.8%) had a node-frequency score below 1.0.
+
+## Reproducing human validation
+
+The optional pipeline validation stage provides exploratory summaries with
+different estimators. Main Table 4 is reproduced from `validation_trials.csv`
+by the separate paper script:
+
+```bash
+python -m pip install '.[paper]'
+python paper/validation_statistics.py --trials ../data/validation_trials.csv --output table4.csv
+```
+
+The script uses pooled hit and false-alarm rates for overall d-prime, the
+log-linear correction `(count + 0.5) / (trials + 1)` for per-rater d-prime and
+two-tailed one-sample t tests, Wilson intervals over real-triple judgments,
+logistic generalized estimating equations with an independence working
+correlation and robust standard errors clustered by rater, and large-sample
+analytic Cohen's kappa intervals. Kappa compares each Yes/No judgment with the
+item's true real/foil status. Four sensory raters completed 29 trials; the
+remaining raters completed 30. The CSV contains every formatted Table 4 cell.
+The accompanying JSON preserves unrounded estimates and trial counts.
 
 ## Parse tolerance
 

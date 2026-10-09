@@ -22,7 +22,7 @@ extraction:
   provider: anthropic
 
 consistency:
-  threshold: 0.50           # retain relations recurring in >= half of runs
+  threshold: 0.50           # cutoff on the four-component composite score
 
 normalization:
   lemmatize_nodes: true

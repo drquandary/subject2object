@@ -28,6 +28,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+paper = ["statsmodels>=0.14"]
 anthropic = ["anthropic>=0.40"]
 openai = ["openai>=1.0"]
 viz = ["matplotlib>=3.7", "adjustText>=1.0"]

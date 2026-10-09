@@ -1,9 +1,15 @@
 """Stage 5b — validation statistics (optional).
 
 Human validation is deliberately outside the automated pipeline: raters are
-people. This stage computes the signal-detection statistics the paper reports
-IF rater judgments are supplied, and otherwise reports that it is waiting for
-them. It never fabricates judgments.
+people. If rater judgments are supplied, this stage computes exploratory
+validation summaries; otherwise it reports that it is waiting for them.
+It never fabricates judgments.
+
+These summaries differ from the paper: d-prime clamps pooled rates rather than
+using the log-linear correction for each rater, and kappa averages agreement
+between rater pairs rather than comparing judgments with real/foil status.
+The odds ratio also uses a pooled count correction rather than a rater-clustered
+logistic fit. Use paper/validation_statistics.py to reproduce main Table 4.
 
 Expected CSV columns: rater_id, item_id (or response_id), network_type,
 item_type ('real'/'foil'), endorsed (0/1).
@@ -18,7 +24,7 @@ STATS_CSV = "validation_statistics.csv"
 
 
 def d_prime(hit_rate: float, fa_rate: float, n_signal: int, n_noise: int) -> float:
-    """d' with a log-linear correction for rates at 0 or 1."""
+    """d' with rates clamped at 0.5/n and 1 - 0.5/n; not log-linear correction."""
     try:
         from scipy.stats import norm
     except ImportError as exc:  # pragma: no cover

@@ -13,8 +13,8 @@ the same response and domain across the bootstrap runs. Four components
                    fraction carrying this relation's label
 
 The composite is their unweighted mean, so it ranges 0-1. A triple is retained
-when the composite reaches the threshold (0.50 in the paper): it must recur in
-at least half of the independent runs.
+when the composite reaches the threshold (0.50 in the paper). The threshold is
+a score cutoff, not a minimum number of extraction runs.
 
 Because the same relation is emitted once per run, the retained rows are then
 deduplicated per (response, domain, node_1, node_2), keeping the highest-scoring
@@ -127,6 +127,12 @@ class ConsistencyStage(Stage):
                 ),
                 "median_consistency": round(
                     float(df[df.network_type == d].overall_consistency.median()), 3
+                ),
+                "retained_mean_consistency": round(
+                    float(stable[stable.network_type == d].overall_consistency.mean()), 3
+                ),
+                "retained_median_consistency": round(
+                    float(stable[stable.network_type == d].overall_consistency.median()), 3
                 ),
             }
             for d in sorted(df.network_type.unique())

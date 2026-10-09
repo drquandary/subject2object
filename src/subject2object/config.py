@@ -48,8 +48,8 @@ class ExtractionConfig:
 class ConsistencyConfig:
     """Stage 3. See Supplementary S6."""
 
-    #: A triple is retained when its composite score reaches this value, i.e. it
-    #: recurred in at least half of the independent runs.
+    #: A triple is retained when its four-component composite score reaches this
+    #: value. This is a score cutoff, not a minimum number of extraction runs.
     threshold: float = 0.50
 
 
